@@ -4,14 +4,17 @@ import sys
 import numpy as np
 import pandas as pd
 
+# Caminhos
 RAIZ_PROJETO = Path(__file__).resolve().parent.parent
 CAMINHO_RAW = RAIZ_PROJETO / "data" / "raw" / "online_retail.csv"
 PASTA_PROCESSED = RAIZ_PROJETO / "data" / "processed"
 CAMINHO_CLEAN = PASTA_PROCESSED / "database_clean.parquet"
 CAMINHO_RFM = PASTA_PROCESSED / "database_rfm.parquet"
 
+# URL
 URL_KAGGLE = "https://www.kaggle.com/datasets/ulrikthygepedersen/online-retail-dataset"
 
+# Referência de renomeação
 MAPA_COLUNAS = {
     "InvoiceNo": "invoice_no",
     "StockCode": "stock_code",
@@ -23,6 +26,7 @@ MAPA_COLUNAS = {
     "Country": "country",
 }
 
+# Referência de códigos errados
 CODIGOS_OPERACIONAIS = [
     "POST", "D", "DOT", "M", "m", "S",
     "AMAZONFEE", "PADS", "B", "CRUK", "BANK CHARGES", "C2",
