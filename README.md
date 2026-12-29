@@ -109,6 +109,11 @@ O Dashboard produzido está disponível online através do Streamlit Community C
 
 Abaixo seguem registros visuais do dashboard
 
+<img src="./images/demo_dashboard.gif"
+     alt="Demonstração do dashboard"
+     width="600"
+     title="Demonstração do dashboard">
+
 <img src="./images/01_visao_geral_kpis.png" 
      alt="Imagem inicial do projeto"
      width="600"
